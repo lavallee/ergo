@@ -4,3 +4,6 @@ __pycache__/
 
 # Harness state: skill projections point into a machine-local cache.
 .claude/
+
+# Tool artifacts (estate hygiene, 2026-12-15)
+.somm/
