@@ -1,5 +1,8 @@
 # ergo
 
+> **[Kickstand](https://kickstand.fyi/) succeeds ergo. New work happens
+> [there](https://github.com/lavallee/kickstand).**
+
 **ergo helps you and your agents work around data pitfalls, and share what
 you've learned.**
 
@@ -74,23 +77,24 @@ and nothing sits between an agent and the text.
 
 ## Install
 
-The skill is the product, so the shortest path is the plugin. In Claude Code:
+The skill is the product, so the shortest path is the plugin. The marketplace
+now carries it as Kickstand. In Claude Code:
 
 ```
 /plugin marketplace add lyra-forge/marketplace
-/plugin install ergo@lyra-forge
+/plugin install kickstand@lyra-forge
 ```
 
 In Codex:
 
 ```bash
 codex plugin marketplace add lyra-forge/marketplace
-codex plugin add ergo@lyra-forge
+codex plugin add kickstand@lyra-forge
 ```
 
 Start a new session. Your agent now knows to look for what is already known
 about a dataset before touching it, and how to write down what it learns. The
-installed skill is `/ergo:ergo` in Claude Code and `$ergo:ergo` in Codex.
+installed skill is `/kickstand:kickstand` in Claude Code and `$kickstand:kickstand` in Codex.
 
 The validator installs separately, and deliberately not as a package — it is a
 single dependency-free file you copy into the repository that holds the pages,
@@ -159,7 +163,7 @@ Shared with ergo's sibling, [flip](https://github.com/lavallee/flip):
   precise, ordinary English otherwise, and nothing invented.
 
 Status: spec draft v0.5, proven against
-[njschooldata](https://github.com/lavallee/njschooldata)'s NJ DOE datasets and
+njschooldata's NJ DOE datasets and
 a second adopting project's multi-publisher source-contract corpus. Run the
 tests with `python3 tests/run.py` and `python3 -m unittest discover tests`.
 Next: executable detection checks, catalog-format exporters, and a directory of
