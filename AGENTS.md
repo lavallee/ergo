@@ -22,8 +22,9 @@ to ergo. Changing one of them is a spec change, not a preference.
   drift fails its build rather than shipping stale.
 - **Plugin packaging is dual-harness**: `.claude-plugin/plugin.json` and
   `.codex-plugin/plugin.json` package the same `skills/` tree and keep one
-  version. The public install paths are `/plugin install ergo@lyra-forge` and
-  `codex plugin add ergo@lyra-forge`.
+  version. The `lyra-forge` marketplace no longer lists ergo; the public install
+  paths are its successor's: `/plugin install kickstand@lyra-forge` and
+  `codex plugin add kickstand@lyra-forge`.
 - **Plain language.** Real terms of art from data work where they are more precise,
   ordinary English otherwise, and nothing invented. No process vocabulary about
   gates, floors, or things being earned. This is why 0.4 renamed `bite` to `pitfall`.

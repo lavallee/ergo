@@ -45,6 +45,17 @@
    monospace-heavy, so the toggle stays available at every width. */
 .site-nav [data-theme-toggle] { display: block; }
 
+/* The successor notice: a plain band under the nav, tinted rather than striped. */
+.successor {
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-ui);
+  padding: var(--sp-3) 0;
+}
+
+.successor p { max-width: 72rem; margin: 0 auto; padding: 0 var(--sp-6); font-weight: 600; }
+.successor a { text-decoration: underline; }
+
 .site-foot {
   border-top: 1px solid var(--border);
   margin-top: var(--sp-24);
@@ -872,3 +883,6 @@
 @media (prefers-reduced-motion: reduce) {
   * { transition-duration: 0ms !important; animation-duration: 0ms !important; }
 }
+
+/* Long URLs and paths in inline code must wrap, or phones scroll sideways. */
+:not(pre) > code, .facts dd { overflow-wrap: anywhere; }
